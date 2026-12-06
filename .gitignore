@@ -3,4 +3,4 @@ Dockerfile.*
 requirements.yml
 !meta/requirements.yml
 **/*undo-tree*
-.jython_cache/
+.ansible
